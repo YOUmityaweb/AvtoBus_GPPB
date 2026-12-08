@@ -1,10 +1,10 @@
-<!-- Raspis_1.26.html -->
+<!-- Raspis_1.28.html -->
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Расписание автобусов (v1.26)</title>
+<title>Расписание автобусов (v1.28)</title>
 <style>
 :root {
   --bg: #f2f4f7;
@@ -141,11 +141,11 @@ h2{margin:0 0 8px;font-size:16px; display:flex; justify-content:space-between; a
 
 <div class="sticky-header">
   <div class="card">
-    <h2>🚌 Расписание (v1.26)</h2>
+    <h2>🚌 Расписание (v1.28)</h2>
     <div class="day-toggle">
         <button class="day-btn active" id="btn-weekdays" onclick="setDayType('weekdays')">Будни</button>
         <button class="day-btn" id="btn-weekends" onclick="setDayType('weekends')">Выходные</button>
-        <button class="day-btn" id="btn-city" onclick="setDayType('city')">Шаттлы города</button>
+        <button class="day-btn" id="btn-city" onclick="setDayType('city')">Шаттлы (пн-пт)</button>
     </div>
     <button class="picker" onclick="openPicker('from')">
       <small>🟢 Откуда</small>
@@ -178,7 +178,7 @@ h2{margin:0 0 8px;font-size:16px; display:flex; justify-content:space-between; a
 </div>
 
 <div class="footer">
-    Разработчик: <b>YOUrkov</b> &nbsp;•&nbsp; Версия: <b>1.26</b> &nbsp;•&nbsp; Дата: <b>07.12.2026</b>
+    Разработчик: <b>YOUrkov</b> &nbsp;•&nbsp; Версия: <b>1.28</b> &nbsp;•&nbsp; Дата: <b>08.12.2026</b>
 </div>
 
 <script>
@@ -293,7 +293,7 @@ var RAW_WEEKDAYS=[
 "Маршрут №17 (ЦЭ)|Обед (02.12)|TSB1=12:00;KPP202=12:02;POV260=12:05;T703=12:15",
 "Маршрут №17 (ЦЭ)|С обеда (02.12)|T703=13:10;POV260=13:20;KPP202=13:23;TSB1=13:25",
 "Маршрут №17|Вечер|PENT=18:28;TRAVM=18:30;GROVD=18:34;AVTOR=18:35;VET=18:38;T703=19:20;T703=19:35;KPP1003=19:45;KPP1003=20:10;T703=20:20;T703=20:44;SHTORM=21:18;SITI=21:22;SKAZ=21:27;PENT70=21:29",
-"Маршрут №18|Утро|POL=07:44;DETSAD=07:46;ABK606=08:15;T703=08:55;FAKEL=09:05",
+"Маршрут №18|Утро|POL=07:44;DETSAD=07:46;ABK606=08:15;T703=08:40;FAKEL=09:05",
 "Маршрут №18|Вечер|ABK606=17:27;POL=17:59;DETSAD=18:00",
 "Маршрут №19|Утро|POL=07:44;DETSAD=07:46;KPP1003=08:10;ABK606=08:22",
 "Маршрут №19|Вечер|KPP1003=17:19;KPP29=17:24;ABK70=17:26;KPP25=17:27;POL=17:53;DETSAD=17:55",
@@ -315,7 +315,7 @@ var RAW_WEEKDAYS=[
 "Маршрут №26|Вечер|VIN=18:26;SEM=18:28;SER=18:30;DEPO=18:32;REPIN=18:35;OLIMP=18:37;KRUC=18:39;ZEYA=18:41;VOEN=18:43;GALER=18:45;MCHES=18:47;ROSSI=18:48;GOSP=18:51;PRUD=18:53;T703=19:20;T703=19:35;KPP1003=19:45;KPP1003=20:10;T703=20:20;T703=20:45;PRUD=21:08;MALIN=21:10;ROSSI=21:13;PLSLAZO=21:14;SHEV=21:15;POCHT=21:17;MARX=21:19;LET40=21:21;VOV=21:23;DEPO=21:26;SER=21:28;LUN=21:30;KRIST=21:32",
 "Маршрут №27 (РМЦ)|Утро|POL=07:10;DETSAD=07:12;KPP25=07:40;KPP25=08:15;T751=08:25",
 "Маршрут №27 (РМЦ)|Вечер|PS120=16:30;T751=16:40;KPP25=16:50;KPP25=17:20;POL=17:45;DETSAD=17:46",
-"Маршрут №28|Утро|KRUC=07:42;ZEYA=07:43;VOEN=07:44;GALER=07:46;MCHES=07:48;ROSSI=07:49;GOSP=07:52;PRUD=07:53;KPP25=08:18;ABK70=08:19;KPP29=08:20;KPP1003=08:24;T703=08:55;POV350=08:59;PS120=09:00;KPP1003=09:02",
+"Маршрут №28|Утро|KRUC=07:42;ZEYA=07:43;VOEN=07:44;GALER=07:46;MCHES=07:48;ROSSI=07:49;GOSP=07:52;PRUD=07:53;KPP25=08:18;ABK70=08:19;KPP29=08:20;KPP1003=08:24;T703=08:40;POV350=08:59;PS120=09:00;KPP1003=09:02",
 "Маршрут №28|Вечер|PS120=16:13;POV350=16:14;T703=16:23;T703=16:30;PS120=16:40;POV350=16:41;T703=16:50;KPP29=17:27;ABK70=17:28;KPP25=17:29;MALIN=17:57;ROSSI=17:59;SHEV=18:00;POCHT=18:02;MARX=18:04;LET40=18:06;VOV=18:08;DISP=18:10;SCH6=18:11;NEKR=18:12;TOPOL=18:14;FRESH=18:15;VRZ=18:16",
 "Маршрут №29|Утро|POL=07:40;DETSAD=07:42;ABK606=08:14;KPP25=08:23;ABK70=08:25;KPP29=08:26",
 "Маршрут №29 (УПЦ)|Обед (пн–пт)|ABK606=12:10;ABK70=12:18;KPP29=12:19",
@@ -371,32 +371,32 @@ var RAW_WEEKENDS=[
 "Шаттл \"СВБ\" (г. Свободный - АГПЗ)|День|EKIMOVA=13:00;REPIN=13:06;OLIMP=13:08;KRUC=13:10;ZEYA=13:12;VOEN=13:14;GALER=13:16;MCHES=13:18;ROSSI=13:20;KONCERT=13:24;ABK606=13:50;ABK70=13:57;KPP29=13:58;KPP29=14:20;ABK70=14:21;ABK606=14:30;FOK=14:55;MALIN=14:57;ROSSI=14:59;SHEV=15:02;POCHT=15:04;MARX=15:06;LET40=15:08;VOV=15:10;EKIMOVA=15:16"
 ];
 
-// === ШАТТЛЫ ПО ГОРОДУ (ПН-СБ) ===
+// === ШАТТЛЫ ПО ГОРОДУ (ПН-ПТ) ===
 var RAW_CITY_SHUTTLES=[
-"Шаттл №3 (пн-сб)|Утро|POL=07:00;DETSAD=07:01;FOK=07:05;LENINA145=07:09;LENINA_MRK=07:10;SHEV=07:11;POCHT=07:13;MARX=07:15;LET40=07:17;SITI=07:20;SEROVA95=07:23;SEROVA47=07:25;VRZ=07:27",
-"Шаттл №3 (пн-сб)|День|VRZ=11:15;FRESH=11:16;SEROVA48=11:18;TRAVM=11:20;GROVD=11:23;OLIMP=11:26;KRUC=11:28;ZEYA=11:30;VOEN=11:32;GALER=11:34;ROSSI=11:36;KONCERT=11:40;POL=11:41",
-"Шаттл №3 (пн-сб)|День|VRZ=12:30;FRESH=12:31;SEROVA48=12:33;TRAVM=12:35;GROVD=12:38;OLIMP=12:41;KRUC=12:43;ZEYA=12:45;VOEN=12:47;GALER=12:49;ROSSI=12:51;KONCERT=12:55;POL=12:56",
-"Шаттл №3 (пн-сб)|День|POL=12:56;DETSAD=12:57;FOK=13:01;LENINA145=13:05;LENINA_MRK=13:06;SHEV=13:07;POCHT=13:09;MARX=13:11;LET40=13:13;SITI=13:16;SEROVA95=13:19;SEROVA47=13:21;VRZ=13:23",
-"Шаттл №3 (пн-сб)|Вечер|VRZ=16:30;FRESH=16:31;SEROVA48=16:33;TRAVM=16:35;GROVD=16:38;OLIMP=16:41;KRUC=16:43;ZEYA=16:45;VOEN=16:47;GALER=16:49;ROSSI=16:51;KONCERT=16:55;POL=16:56",
-"Шаттл №3 (пн-сб)|Вечер|POL=16:56;DETSAD=16:57;FOK=17:01;LENINA145=17:05;LENINA_MRK=17:06;SHEV=17:07;POCHT=17:09;MARX=17:11;LET40=17:13;SITI=17:16;SEROVA95=17:19;SEROVA47=17:21;VRZ=17:23",
+"Шаттл №3 (пн-пт)|Утро|POL=07:00;DETSAD=07:01;FOK=07:05;LENINA145=07:09;LENINA_MRK=07:10;SHEV=07:11;POCHT=07:13;MARX=07:15;LET40=07:17;SITI=07:20;SEROVA95=07:23;SEROVA47=07:25;VRZ=07:27",
+"Шаттл №3 (пн-пт)|День|VRZ=11:15;FRESH=11:16;SEROVA48=11:18;TRAVM=11:20;GROVD=11:23;OLIMP=11:26;KRUC=11:28;ZEYA=11:30;VOEN=11:32;GALER=11:34;ROSSI=11:36;KONCERT=11:40;POL=11:41",
+"Шаттл №3 (пн-пт)|День|VRZ=12:30;FRESH=12:31;SEROVA48=12:33;TRAVM=12:35;GROVD=12:38;OLIMP=12:41;KRUC=12:43;ZEYA=12:45;VOEN=12:47;GALER=12:49;ROSSI=12:51;KONCERT=12:55;POL=12:56",
+"Шаттл №3 (пн-пт)|День|POL=12:56;DETSAD=12:57;FOK=13:01;LENINA145=13:05;LENINA_MRK=13:06;SHEV=13:07;POCHT=13:09;MARX=13:11;LET40=13:13;SITI=13:16;SEROVA95=13:19;SEROVA47=13:21;VRZ=13:23",
+"Шаттл №3 (пн-пт)|Вечер|VRZ=16:30;FRESH=16:31;SEROVA48=16:33;TRAVM=16:35;GROVD=16:38;OLIMP=16:41;KRUC=16:43;ZEYA=16:45;VOEN=16:47;GALER=16:49;ROSSI=16:51;KONCERT=16:55;POL=16:56",
+"Шаттл №3 (пн-пт)|Вечер|POL=16:56;DETSAD=16:57;FOK=17:01;LENINA145=17:05;LENINA_MRK=17:06;SHEV=17:07;POCHT=17:09;MARX=17:11;LET40=17:13;SITI=17:16;SEROVA95=17:19;SEROVA47=17:21;VRZ=17:23",
 
-"Шаттл №4 (пн-сб)|Утро|POL=07:04;DETSAD=07:05;FOK=07:09;ROSSI=07:11;PLSLAZO=07:12;SHEV=07:13;POCHT=07:15;MARX=07:17;LET40=07:19;VOV=07:21;OKTYABRSKAYA65=07:25;TOPOL=07:27;FRESH=07:28;VRZ=07:29",
-"Шаттл №4 (пн-сб)|День|VRZ=12:14;FRESH=12:15;TOPOL=12:16;SCH6=12:18;REPIN=12:22;OLIMP=12:24;KRUC=12:26;ZEYA=12:28;VOEN=12:30;GALER=12:32;ROSSI=12:34;KONCERT=12:38;POL=12:39",
-"Шаттл №4 (пн-сб)|День|VRZ=13:20;FRESH=13:21;TOPOL=13:22;SCH6=13:24;REPIN=13:28;OLIMP=13:30;KRUC=13:32;ZEYA=13:34;VOEN=13:36;GALER=13:38;ROSSI=13:40;KONCERT=13:44;POL=13:45",
-"Шаттл №4 (пн-сб)|День|POL=13:45;DETSAD=13:46;FOK=13:50;ROSSI=13:52;PLSLAZO=13:53;SHEV=13:54;POCHT=13:56;MARX=13:58;LET40=14:00;VOV=14:02;OKTYABRSKAYA65=14:06;TOPOL=14:08;FRESH=14:09;VRZ=14:10",
-"Шаттл №4 (пн-сб)|Вечер|POL=16:23;DETSAD=16:24;FOK=16:28;ROSSI=16:30;PLSLAZO=16:31;SHEV=16:32;POCHT=16:34;MARX=16:36;LET40=16:38;VOV=16:40;OKTYABRSKAYA65=16:44;TOPOL=16:46;FRESH=16:47;VRZ=16:48",
-"Шаттл №4 (пн-сб)|Вечер|VRZ=17:20;FRESH=17:21;TOPOL=17:22;SCH6=17:24;REPIN=17:28;OLIMP=17:30;KRUC=17:32;ZEYA=17:34;VOEN=17:36;GALER=17:38;ROSSI=17:40;KONCERT=17:44;POL=17:45",
-"Шаттл №4 (пн-сб)|Вечер|POL=17:45;DETSAD=17:46;FOK=17:50;ROSSI=17:52;PLSLAZO=17:53;SHEV=17:54;POCHT=17:56;MARX=17:58;LET40=18:00;VOV=18:02;OKTYABRSKAYA65=18:06;TOPOL=18:08;FRESH=18:09;VRZ=18:10",
-"Шаттл №4 (пн-сб)|Вечер|VRZ=18:25;FRESH=18:26;TOPOL=18:27;SCH6=18:29;REPIN=18:33;OLIMP=18:35;KRUC=18:37;ZEYA=18:39;VOEN=18:41;GALER=18:43;ROSSI=18:45;KONCERT=18:49;POL=18:50",
+"Шаттл №4 (пн-пт)|Утро|POL=07:04;DETSAD=07:05;FOK=07:09;ROSSI=07:11;PLSLAZO=07:12;SHEV=07:13;POCHT=07:15;MARX=07:17;LET40=07:19;VOV=07:21;OKTYABRSKAYA65=07:25;TOPOL=07:27;FRESH=07:28;VRZ=07:29",
+"Шаттл №4 (пн-пт)|День|VRZ=12:14;FRESH=12:15;TOPOL=12:16;SCH6=12:18;REPIN=12:22;OLIMP=12:24;KRUC=12:26;ZEYA=12:28;VOEN=12:30;GALER=12:32;ROSSI=12:34;KONCERT=12:38;POL=12:39",
+"Шаттл №4 (пн-пт)|День|VRZ=13:20;FRESH=13:21;TOPOL=13:22;SCH6=13:24;REPIN=13:28;OLIMP=13:30;KRUC=13:32;ZEYA=13:34;VOEN=13:36;GALER=13:38;ROSSI=13:40;KONCERT=13:44;POL=13:45",
+"Шаттл №4 (пн-пт)|День|POL=13:45;DETSAD=13:46;FOK=13:50;ROSSI=13:52;PLSLAZO=13:53;SHEV=13:54;POCHT=13:56;MARX=13:58;LET40=14:00;VOV=14:02;OKTYABRSKAYA65=14:06;TOPOL=14:08;FRESH=14:09;VRZ=14:10",
+"Шаттл №4 (пн-пт)|Вечер|POL=16:23;DETSAD=16:24;FOK=16:28;ROSSI=16:30;PLSLAZO=16:31;SHEV=16:32;POCHT=16:34;MARX=16:36;LET40=16:38;VOV=16:40;OKTYABRSKAYA65=16:44;TOPOL=16:46;FRESH=16:47;VRZ=16:48",
+"Шаттл №4 (пн-пт)|Вечер|VRZ=17:20;FRESH=17:21;TOPOL=17:22;SCH6=17:24;REPIN=17:28;OLIMP=17:30;KRUC=17:32;ZEYA=17:34;VOEN=17:36;GALER=17:38;ROSSI=17:40;KONCERT=17:44;POL=17:45",
+"Шаттл №4 (пн-пт)|Вечер|POL=17:45;DETSAD=17:46;FOK=17:50;ROSSI=17:52;PLSLAZO=17:53;SHEV=17:54;POCHT=17:56;MARX=17:58;LET40=18:00;VOV=18:02;OKTYABRSKAYA65=18:06;TOPOL=18:08;FRESH=18:09;VRZ=18:10",
+"Шаттл №4 (пн-пт)|Вечер|VRZ=18:25;FRESH=18:26;TOPOL=18:27;SCH6=18:29;REPIN=18:33;OLIMP=18:35;KRUC=18:37;ZEYA=18:39;VOEN=18:41;GALER=18:43;ROSSI=18:45;KONCERT=18:49;POL=18:50",
 
-"Шаттл №5 (пн-сб)|Утро|POL=07:08;DETSAD=07:09;FOK=07:13;ROSSI=07:15;PLSLAZO=07:16;SHEV=07:17;POCHT=07:19;MARX=07:21;LET40=07:23;VOV=07:25;SCH11=07:39;DOK=07:40",
-"Шаттл №5 (пн-сб)|Утро|POL=08:16;DETSAD=08:17;FOK=08:21;ROSSI=08:23;PLSLAZO=08:24;SHEV=08:25;POCHT=08:27;MARX=08:29;LET40=08:31;VOV=08:33;SCH11=08:47;DOK=08:48",
-"Шаттл №5 (пн-сб)|День|POL=11:39;DETSAD=11:40;FOK=11:44;ROSSI=11:46;PLSLAZO=11:47;SHEV=11:48;POCHT=11:50;MARX=11:52;LET40=11:54;VOV=11:56;SCH11=12:10;DOK=12:11",
-"Шаттл №5 (пн-сб)|День|DOK=12:42;SCH11=12:43;REPIN=12:53;OLIMP=12:53;KRUC=12:55;ZEYA=12:57;VOEN=12:59;GALER=13:01;ROSSI=13:03;KONCERT=13:07",
-"Шаттл №5 (пн-сб)|День|POL=13:08;DETSAD=13:09;FOK=13:13;ROSSI=13:15;PLSLAZO=13:16;SHEV=13:17;POCHT=13:19;MARX=13:21;LET40=13:23;VOV=13:25;SCH11=13:39;DOK=13:40",
-"Шаттл №5 (пн-сб)|День|DOK=13:49;SCH11=13:50;REPIN=14:00;OLIMP=14:02;KRUC=14:04;ZEYA=14:06;VOEN=14:08;GALER=14:10;ROSSI=14:12;KONCERT=14:14",
-"Шаттл №5 (пн-сб)|Вечер|DOK=17:49;SCH11=17:50;REPIN=18:00;OLIMP=18:02;KRUC=18:04;ZEYA=18:06;VOEN=18:08;GALER=18:10;ROSSI=18:12;KONCERT=18:16",
-"Шаттл №5 (пн-сб)|Вечер|POL=18:17;DETSAD=18:18;FOK=18:22;ROSSI=18:24;PLSLAZO=18:25;SHEV=18:26;POCHT=18:28;MARX=18:30;LET40=18:32;VOV=18:34"
+"Шаттл №5 (пн-пт)|Утро|POL=07:08;DETSAD=07:09;FOK=07:13;ROSSI=07:15;PLSLAZO=07:16;SHEV=07:17;POCHT=07:19;MARX=07:21;LET40=07:23;VOV=07:25;SCH11=07:39;DOK=07:40",
+"Шаттл №5 (пн-пт)|Утро|POL=08:16;DETSAD=08:17;FOK=08:21;ROSSI=08:23;PLSLAZO=08:24;SHEV=08:25;POCHT=08:27;MARX=08:29;LET40=08:31;VOV=08:33;SCH11=08:47;DOK=08:48",
+"Шаттл №5 (пн-пт)|День|POL=11:39;DETSAD=11:40;FOK=11:44;ROSSI=11:46;PLSLAZO=11:47;SHEV=11:48;POCHT=11:50;MARX=11:52;LET40=11:54;VOV=11:56;SCH11=12:10;DOK=12:11",
+"Шаттл №5 (пн-пт)|День|DOK=12:42;SCH11=12:43;REPIN=12:53;OLIMP=12:53;KRUC=12:55;ZEYA=12:57;VOEN=12:59;GALER=13:01;ROSSI=13:03;KONCERT=13:07",
+"Шаттл №5 (пн-пт)|День|POL=13:08;DETSAD=13:09;FOK=13:13;ROSSI=13:15;PLSLAZO=13:16;SHEV=13:17;POCHT=13:19;MARX=13:21;LET40=13:23;VOV=13:25;SCH11=13:39;DOK=13:40",
+"Шаттл №5 (пн-пт)|День|DOK=13:49;SCH11=13:50;REPIN=14:00;OLIMP=14:02;KRUC=14:04;ZEYA=14:06;VOEN=14:08;GALER=14:10;ROSSI=14:12;KONCERT=14:14",
+"Шаттл №5 (пн-пт)|Вечер|DOK=17:49;SCH11=17:50;REPIN=18:00;OLIMP=18:02;KRUC=18:04;ZEYA=18:06;VOEN=18:08;GALER=18:10;ROSSI=18:12;KONCERT=18:16",
+"Шаттл №5 (пн-пт)|Вечер|POL=18:17;DETSAD=18:18;FOK=18:22;ROSSI=18:24;PLSLAZO=18:25;SHEV=18:26;POCHT=18:28;MARX=18:30;LET40=18:32;VOV=18:34"
 ];
 
 var currentDayType = 'weekdays';
@@ -438,7 +438,7 @@ function rebuildData() {
     var ca = cat(a), cb = cat(b);
     if (ca !== cb) return ca - cb;
 
-    if (ca === 1) {
+    if (ca === 1) { // ЖМР
       var getOrder = function(x) {
         if (x === STOPS.POL) return 1;
         if (x === STOPS.DETSAD) return 2;
@@ -450,13 +450,13 @@ function rebuildData() {
       if (pa !== pb) return pa - pb;
     }
     
-    if (ca === 5) {
+    if (ca === 4) { // Остановки на заводе (T703/T383)
       var pa = (a === STOPS.T703 || a === STOPS.T383) ? 0 : 1;
       var pb = (b === STOPS.T703 || b === STOPS.T383) ? 0 : 1;
       if (pa !== pb) return pa - pb;
     }
 
-    if (ca === 4) {
+    if (ca === 5) { // Улицы - Остановки
       var topStops = [STOPS.FRESH, STOPS.VRZ, STOPS.DOK];
       var pa = topStops.indexOf(a) !== -1 ? 0 : 1;
       var pb = topStops.indexOf(b) !== -1 ? 0 : 1;
@@ -468,12 +468,12 @@ function rebuildData() {
 }
 
 function cat(s) {
-  if (s === STOPS.POL || s === STOPS.DETSAD || s === STOPS.KONCERT || s === STOPS.FOK) return 1;
-  if (s.indexOf("Михаила Архангела") >= 0) return 1;
-  if (s.indexOf("АБК") === 0) return 2;
-  if (s.indexOf("КПП") === 0) return 3;
-  if (s.indexOf("Ул.") === 0 || s.indexOf("Микрорайон") === 0) return 4;
-  return 5;
+  if (s === STOPS.POL || s === STOPS.DETSAD || s === STOPS.KONCERT || s === STOPS.FOK) return 1; // ЖМР
+  if (s.indexOf("Михаила Архангела") >= 0) return 1; // ЖМР
+  if (s.indexOf("АБК") === 0) return 2; // АБК
+  if (s.indexOf("КПП") === 0) return 3; // КПП
+  if (s.indexOf("Ул.") === 0 || s.indexOf("Микрорайон") === 0) return 5; // Улицы - Остановки
+  return 4; // Остановки на заводе
 }
 
 var fromValue = STOPS.POL, toValue = STOPS.ABK606, currentPicker = null;
@@ -511,7 +511,7 @@ function setDayType(type) {
 function openPicker(which) {
   currentPicker = which;
   overlayTitle.textContent = which === "from" ? "Откуда" : "Куда";
-  var catNames = {1: "ЖМР", 2: "АБК", 3: "КПП", 4: "Улицы", 5: "Прочее"};
+  var catNames = {1: "ЖМР", 2: "АБК", 3: "КПП", 4: "Остановки на заводе", 5: "Улицы - Остановки"};
   var html = "";
   var lastCat = -1;
   for (var i = 0; i < ALL_STOPS.length; i++) {
@@ -721,7 +721,7 @@ function searchRoutes() {
 
       var displayName = x.name;
       if (x.isCity) {
-        displayName = x.name.replace(" (пн-сб)", "") + " (" + x.fromName + " → " + x.toName + ")";
+        displayName = x.name.replace(" (пн-пт)", "") + " (" + x.fromName + " → " + x.toName + ")";
       }
 
       out += '<div class="route-card ' + k + (isLong ? ' long-route' : '') + '" onclick="toggleCard(this)">' +
