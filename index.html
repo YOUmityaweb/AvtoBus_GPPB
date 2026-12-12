@@ -1,10 +1,10 @@
-<!-- Raspis_1.33.html -->
+<!-- Raspis_1.34.html -->
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Расписание автобусов (v1.33)</title>
+<title>Расписание автобусов (v1.34)</title>
 <style>
 :root {
   --bg: #f2f4f7;
@@ -44,7 +44,33 @@ body{
 h2{margin:0 0 8px;font-size:16px; display:flex; justify-content:space-between; align-items:center;}
 .disclaimer{background:#fffbeb;border:1px solid #f59e0b;color:#92400e;padding:8px 10px;border-radius:8px;font-size:11px;margin-bottom:8px;line-height:1.3}
 .day-toggle{display:flex;gap:4px;margin-bottom:8px}
-.day-btn{flex:1;padding:6px 2px;border:1px solid var(--border);background:#fff;border-radius:6px;font-size:10px;font-weight:600;color:var(--text-muted);cursor:pointer;transition:all 0.2s;font-family:inherit;text-align:center; min-height:36px;}
+.day-btn{
+  flex:1;
+  padding:6px 2px;
+  border:1px solid var(--border);
+  background:#fff;
+  border-radius:6px;
+  font-size:15px;
+  font-weight:700;
+  color:var(--text-muted);
+  cursor:pointer;
+  transition:all 0.2s;
+  font-family:inherit;
+  text-align:center;
+  min-height:56px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  line-height:1.15;
+}
+.day-btn small{
+  display:block;
+  font-size:10px;
+  font-weight:400;
+  opacity:0.85;
+  margin-top:2px;
+}
 .day-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
 .picker{display:block;width:100%;background:#fff;border:1px solid var(--border);border-radius:8px;padding:8px 10px;margin-bottom:6px;cursor:pointer;text-align:left;font:inherit;color:inherit; min-height:48px; transition: background 0.1s;}
 .picker:active{background:#f0f0f5}
@@ -141,11 +167,11 @@ h2{margin:0 0 8px;font-size:16px; display:flex; justify-content:space-between; a
 
 <div class="sticky-header">
   <div class="card">
-    <h2>🚌 Расписание (v1.33)</h2>
+    <h2>🚌 Расписание (v1.34)</h2>
     <div class="day-toggle">
-        <button class="day-btn active" id="btn-weekdays" onclick="setDayType('weekdays')">Будни (с 14.12.2026)</button>
-        <button class="day-btn" id="btn-weekends" onclick="setDayType('weekends')">Выходные (с 12.12.2026)</button>
-        <button class="day-btn" id="btn-city" onclick="setDayType('city')">Шаттлы (пн-сб)</button>
+        <button class="day-btn active" id="btn-weekdays" onclick="setDayType('weekdays')">Будни<small>с 14.12.2026</small></button>
+        <button class="day-btn" id="btn-weekends" onclick="setDayType('weekends')">Выходные<small>с 12.12.2026</small></button>
+        <button class="day-btn" id="btn-city" onclick="setDayType('city')">Шаттлы<small>пн-сб</small></button>
     </div>
     <button class="picker" onclick="openPicker('from')">
       <small>🟢 Откуда</small>
@@ -178,11 +204,12 @@ h2{margin:0 0 8px;font-size:16px; display:flex; justify-content:space-between; a
 </div>
 
 <div class="footer">
-    Разработчик: <b>YOUrkov</b> &nbsp;•&nbsp; Версия: <b>1.33</b> &nbsp;•&nbsp; Дата: <b>14.12.2026</b>
+    Разработчик: <b>YOUrkov</b> &nbsp;•&nbsp; Версия: <b>1.34</b> &nbsp;•&nbsp; Дата сборки: <b id="buildDate"></b>
 </div>
 
 <script>
 try {
+document.getElementById('buildDate').textContent = new Date().toLocaleDateString('ru-RU');
 var STOPS={
   VRZ:"Ул. Октябрьская, 3 (ВРЗ)",
   FRESH:"Ул. Октябрьская, 18 (ул. Станиславского, м-н «Fresh Market») Школа № 192",
